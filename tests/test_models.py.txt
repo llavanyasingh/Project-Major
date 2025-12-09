@@ -1,0 +1,12 @@
+# tests/test_models.py
+from models import Detector
+import numpy as np
+import cv2
+
+def test_detector_load_and_predict():
+    det = Detector('yolov8n', imgsz=320)
+    # create blank image
+    img = np.zeros((320,320,3), dtype='uint8')
+    res = det.predict(img)
+    # Should return result object with boxes attribute
+    assert hasattr(res, 'boxes')

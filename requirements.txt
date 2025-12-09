@@ -1,0 +1,15 @@
+opencv-python>=4.7.0
+numpy>=1.24
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+timm>=0.9.0
+PySimpleGUI>=4.66.0
+pyttsx3>=2.90
+SpeechRecognition>=3.8.1
+vosk>=0.3.48
+pyaudio>=0.2.13
+scikit-learn>=1.2.2
+matplotlib>=3.7.1
+pandas>=2.1.1
+pytest>=7.0.0

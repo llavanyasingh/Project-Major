@@ -1,0 +1,15 @@
+# tests/test_utils.py
+import numpy as np
+from utils import navigation_hint
+def test_navigation_hint_center():
+    w = 640
+    cx = 320
+    assert navigation_hint(cx, w) == "center"
+def test_navigation_hint_left():
+    w = 640
+    cx = 100
+    assert navigation_hint(cx, w) == "left"
+def test_navigation_hint_right():
+    w = 640
+    cx = 600
+    assert navigation_hint(cx, w) == "right"
